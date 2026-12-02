@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const pitch =
-  "SIGNPOST: you are the tutorial signpost, dodging the hero's sword while teaching him to parry the blow that kills you.";
+  "HEIRLOOM: you are a sword passed from hero to hero. Choose who wields you next, then live with what they cut.";
 
 const MAX_PITCH_CHARS = 140;
 const pitchChars = [...pitch].length;
